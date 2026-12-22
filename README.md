@@ -3,6 +3,8 @@
 Official source for the Equis Nexus corporate website and private investor
 preview.
 
+![Equis Nexus home page](docs/screenshots/home.png)
+
 - Website: [equis-nexus.com](https://equis-nexus.com)
 - Contact: [icontact@equis-nexus.com](mailto:icontact@equis-nexus.com)
 - Legal entity: Equis Nexus 合同会社 (Godo Kaisha), Japan
